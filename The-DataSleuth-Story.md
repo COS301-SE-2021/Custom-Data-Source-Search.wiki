@@ -5,9 +5,10 @@ On this page you can find a brief summary of the project, as well as an overview
 ## Workflow Overview
 
 The team has 2h workslots scheduled for every day of the work week, with a 4h long "overflow" slot scheduled on Saturdays. Before each session the team quickly meets in our General channel on Discord, to discuss what we will be doing that day. Afterwards another short debriefing session is held.<br>
-![Nooks](http://drive.google.com/uc?export=view&id=1yLVEUSPQg7zpscyZo4eGF1mbCy1XE1I4)<br>
 Scheduled work slots like this works very well, as it remove the hassle of setting up meeting times, and allows the team to work in a rhythmic way.<br><br>
-During these work slots the team works in pairs in "Coding Chambers" Discord channels. Pair programming works well for us, as it allows us to review code as it is written, and also helps the team to share knowledge in general as well as project specific knowledge. Sometimes work does not lend itself well to pair programming (or you are the odd one out and you don't have a coding buddy) for times like these we each have our own "Nook" channel on discord where we can work in such a manner that team mates would be able to ask us a question if it were really necessary, yet each person can disable all other notifications, so that they can focus.
+During these work slots the team works in pairs in "Coding Chambers" Discord channels. Pair programming works well for us, as it allows us to review code as it is written, and also helps the team to share knowledge in general as well as project specific knowledge. 
+![Nooks](http://drive.google.com/uc?export=view&id=1yLVEUSPQg7zpscyZo4eGF1mbCy1XE1I4)<br>
+Sometimes work does not lend itself well to pair programming (or you are the odd one out and you don't have a coding buddy) for times like these we each have our own "Nook" channel on discord where we can work in such a manner that team mates would be able to ask us a question if it were really necessary, yet each person can disable all other notifications, so that they can focus.
 
 
 ## Branching and Tickets
