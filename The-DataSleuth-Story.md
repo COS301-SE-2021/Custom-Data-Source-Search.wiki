@@ -12,6 +12,11 @@ Sometimes work does not lend itself well to pair programming (or you are the odd
 
 
 ## Branching and Tickets
+There are 5 classes of branches. 
+feature, fix, refactor, explore, and demo.
+after picking a class for a branch, you name the rest of the branch with the ticket number and name
+
+e.x. feature/42-all-the-answers
 
 ## Architecture
 
